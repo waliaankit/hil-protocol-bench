@@ -24,6 +24,11 @@ int main(void) {
     if (got != 4) {
         printf("BAD_LENGTH: got %zu\n", got);
         return 0;
+    
+}
+    if (msg[0] != 0xAA) {
+        printf("BAD_SYNC: got 0x%02X\n", msg[0]);
+        return 0;
     }
 
     uint8_t expected = crc8(msg, 3);

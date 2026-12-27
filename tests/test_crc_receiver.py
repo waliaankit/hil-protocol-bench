@@ -17,3 +17,6 @@ def test_double_byte_corruption():
 
 def test_short_frame():
     assert send(bytes([0xAA, 0x01, 0x2A])) == "BAD_LENGTH: got 3"
+
+def test_bad_sync():
+    assert send(bytes([0xBB, 0x01, 0x2A, 197])) == "BAD_SYNC: got 0xBB"
