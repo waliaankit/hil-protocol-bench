@@ -1,4 +1,5 @@
 # HIL Protocol Test Bench
+![CI](https://github.com/waliaankit/hil-protocol-bench/actions/workflows/ci.yml/badge.svg)
 
 Deterministic C11 binary framing and automated Python (`pytest`) fault-injection harness for 4-byte protocol frames (`[0xAA, CMD, VAL, CRC]`).
 
